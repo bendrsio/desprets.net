@@ -1,7 +1,7 @@
 import type { ComponentType } from "react";
 import type { ProjectSlug } from "@/app/projects";
 import SudokuArticle from "@/content/projects/sudoku.mdx";
-import BedrockArticle from "@/content/projects/bedrock.mdx";
+import BananasArticle from "@/content/projects/bananas.mdx";
 import DespretsNetArticle from "@/content/projects/desprets-net.mdx";
 import EmojiPickerArticle from "@/content/projects/emoji-picker.mdx";
 import FundamentalArticle from "@/content/projects/fundamental.mdx";
@@ -12,7 +12,7 @@ import SkribblChatArticle from "@/content/projects/skribbl-chat.mdx";
 
 export const projectArticles: Record<ProjectSlug, ComponentType> = {
   sudoku: SudokuArticle,
-  bedrock: BedrockArticle,
+  bananas: BananasArticle,
   garden: GardenArticle,
   fundamental: FundamentalArticle,
   imagn: ImagnArticle,

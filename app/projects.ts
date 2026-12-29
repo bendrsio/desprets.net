@@ -20,13 +20,12 @@ export const projects: Project[] = [
     externalHref: "https://apps.apple.com/app/id6817976770",
   },
   {
-    slug: "bedrock",
-    title: "Bedrock",
-    years: "Ongoing",
+    slug: "bananas",
+    title: "Bananas",
+    years: "2025 – 2026",
     description: "Level up your notes with the power of Markdown",
     technologies: ["React", "Tailwind", "TypeScript", "Electron"],
-    github: "https://github.com/bendsp/bedrock",
-    link: "https://bedrock.desprets.net/",
+    github: "https://github.com/bendsp/bananas",
   },
   {
     slug: "imagn",
